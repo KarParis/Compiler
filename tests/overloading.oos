@@ -1,0 +1,66 @@
+
+##############################################################
+
+class C1:
+    int x, y;
+    ;
+
+    def __init__(self): C1
+        self.x = 0;
+        self.y = 0;
+        ;
+
+    def __init__(self, int x, int y): C1
+        self.x = x;
+        self.y = y;
+        ;
+
+    def add_dx(self, int dx): -
+        self.x = self.x + dx;
+        ;
+
+    def move(self, int dx, int dy): - 
+        self.x = self.x + dx;
+        self.y = self.y + dy;
+        ;
+
+    def get_x(self): int
+        return self.x;
+        ;
+
+    def get_y(self): int
+        return self.y;
+        ;
+
+##############################################################
+
+class C2:
+    C1 start;
+    C1 end;
+    ;
+
+    def __init__(self, int x1, int y1, int x2, int y2): C2
+        self.start = C1(x1, y1);
+        self.end = C1(x2, y2);
+        ;
+
+    def res(self): int
+        return self.start.get_x() + self.start.get_y() + self.end.get_x() + self.end.get_y();
+        ;
+
+##############################################################
+
+class Main:
+    C1 a;
+    C1 b;
+    C2 c;
+    ;
+
+    def main(self): -
+        a = C1();
+        b = C1(3, 4);
+        a.add_dx(2);
+        b.move(1, 2);
+        c = C2(a.get_x(), a.get_y(), b.get_x(), b.get_y());
+        print c.res();
+        ;

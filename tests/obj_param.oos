@@ -1,0 +1,37 @@
+
+##############################################################
+
+class Item:
+    int val;
+    ;
+
+    def __init__(self, int val): Item
+        self.val = val;
+        ;
+
+    def get_val(self): int
+        return self.val;
+        ;
+
+    def mult(self, int x): Item
+        Item tmp;
+        ;
+        tmp = Item(self.val * x);
+        return tmp;
+        ;
+
+    def add(self, Item other): int
+        return self.val + other.get_val();
+        ;
+
+##############################################################
+
+class Main:
+    Item a, b;
+    ;
+
+    def main(self): -
+        a = Item(10);
+        b = a.mult(2);
+        print a.add(b);
+        ;

@@ -8,13 +8,11 @@ class Complex:
     def __init__(self): Complex
         self.real = 0;
         self.img = 0;
-        return self;
         ;
 
     def __init__(self, int real, int img): Complex
         self.real = real;
         self.img = img;
-        return self;
         ;
 
     def get_complex(self): Complex

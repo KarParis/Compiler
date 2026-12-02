@@ -886,10 +886,10 @@ class oosMyListener(oosListener):
             exp1 = self.c_code[ctx.expression(0)]
             exp2 = self.c_code[ctx.expression(1)]
             op = ctx.rel_oper().getText()
-            if op == "==":
-                op = "=="
-            elif op == "<>":
-                op = "!="
+            #if op == "==":
+            #    op = "=="
+            #elif op == "<>":
+            #    op = "!="
             
             self.c_code[ctx] = f"{exp1} {op} {exp2}"
 

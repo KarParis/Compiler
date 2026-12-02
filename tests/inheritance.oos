@@ -1,0 +1,77 @@
+
+##############################################################
+
+class Shape:
+    int x, y;
+    ;
+
+    def __init__(self, int x, int y): Shape
+        self.x = x;
+        self.y = y;
+        ;
+
+    def move(self, int dx, int dy): -
+        self.x = self.x + dx;
+        self.y = self.y + dy;
+        ;
+
+    def get_x(self): int
+        return self.x;
+        ;
+    
+    def describe(self): int
+        return 1;
+        ;
+
+##############################################################
+
+class ColoredShape (Shape):
+    int color;
+    ;
+
+    def __init__(self, int x, int y, int color): ColoredShape
+        self.x = x;
+        self.y = y;
+        self.color = color;
+        ;
+
+    def get_color(self): int
+        return self.color;
+        ;
+
+    def describe(self): int
+        return 2;
+        ;
+
+##############################################################
+
+class Box (ColoredShape):
+    int size;
+    ;
+
+    def __init__(self, int x, int y, int color, int size): Box
+        self.x = x;
+        self.y = y;
+        self.color = color;
+        self.size = size;
+        ;
+
+    def total(self): int
+            return self.x + self.y + self.color + self.size;
+            ;
+
+##############################################################
+
+class Main:
+    Box b;
+    ;
+
+    def main(self): -
+        b = Box(2, 3, 10, 5);
+        print b.get_x();
+        print b.get_color();
+        print b.describe();
+        b.move(4, 6);
+        print b.get_x();
+        print b.total();
+        ;

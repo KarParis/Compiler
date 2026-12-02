@@ -1,0 +1,46 @@
+
+##############################################################
+
+class Logic:
+    int a, b;
+    ;
+
+    def __init__(self, int a, int b): Logic
+        self.a = a;
+        self.b = b;
+        ;
+
+    def calc(self): int
+        int res;
+        ;
+        res = -self.a + self.b * 2 - (self.a + self.b) / 3;
+        return res;
+        ;
+
+    def logic_test(self, int x, int y, int z): -
+        if ([x > 0 or y > 0 and z > 0]):
+            print 1;
+        else:
+            print 0;
+        endif;
+        if ([[x > 0 or y > 0] and z > 0]):
+            print 1;
+        else:
+            print 0;
+        endif;
+        if (not[not[x == self.a]] and y != self.b and z <= 10 and x >= 1):
+            print 100;
+        endif;
+        ;
+    
+##############################################################
+
+class Main:
+    Logic c;
+    ;
+
+    def main(self): -
+        c = Logic(4, 5);
+        print c.calc();
+        c.logic_test(4, 2, 0);
+        ;

@@ -7,7 +7,6 @@ class Check:
 
     def __init__(self): Check
         self.z = 0;
-        return self;
         ;
 
     def not_test(self, int x): -
@@ -69,7 +68,7 @@ class Check:
                 print x;
             else:
                 x = 0;
-            endif;
+            endif
         endwhile;
         ;
 
