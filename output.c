@@ -4,80 +4,162 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-typedef struct Complex{
-	int real, img;
-} Complex;
+typedef struct Shape{
+	int x, y;
+	int color;
+} Shape;
 
-Complex* Complex_init(struct Complex* self) {
+Shape* Shape_init(struct Shape* self, int x, int y) {
 	if (self == NULL) {
-		self = (Complex*) malloc(sizeof(Complex));
+		self = (Shape*) malloc(sizeof(Shape));
 	}
 	
-	self->real = 0;
-	self->img = 0;
+	self->x = x;
+	self->y = y;
 	return self;
 }
 
-Complex* Complex_init_2(struct Complex* self, int real, int img) {
+Shape* Shape_init_2(struct Shape* self, int x, int y, int color) {
 	if (self == NULL) {
-		self = (Complex*) malloc(sizeof(Complex));
+		self = (Shape*) malloc(sizeof(Shape));
 	}
 	
-	self->real = real;
-	self->img = img;
+	self->x = x;
+	self->y = y;
+	self->color = color;
 	return self;
 }
 
-struct Complex* Complex_get_complex(struct Complex* self) {
+void Shape_move(struct Shape* self, int dx, int dy) {
+	self->x = self->x+ dx;
+	self->y = self->y+ dy;
+}
+
+void Shape_move_2(struct Shape* self, int dx) {
+	self->x = self->x+ dx;
+}
+
+void Shape_set_x(struct Shape* self, int x) {
+	self->x = x;
+}
+
+int Shape_get_x(struct Shape* self) {
+	return self->x;
+}
+
+typedef struct Circle{
+	struct Shape super;
+	int radius;
+} Circle;
+
+Circle* Circle_init(struct Circle* self, int radius) {
+	if (self == NULL) {
+		self = (Circle*) malloc(sizeof(Circle));
+	}
+	
+	self->radius = radius;
 	return self;
 }
 
-void Complex_set_complex(struct Complex* self, int real, int img) {
-	self->real = real;
-	self->img = img;
+Circle* Circle_init_2(struct Circle* self, int x, int y, int color, int radius) {
+	if (self == NULL) {
+		self = (Circle*) malloc(sizeof(Circle));
+	}
+	
+	self->super.x = x;
+	self->super.y = y;
+	self->super.color = color;
+	self->radius = radius;
+	return self;
 }
 
-int Complex_get_real(struct Complex* self) {
-	return self->real;
+int Circle_get_radius(struct Circle* self) {
+	return self->radius;
 }
 
-void Complex_set_real(struct Complex* self, int real) {
-	self->real = real;
+int Circle_area(struct Circle* self) {
+	int int_pi;
+	int_pi = 3;
+	return int_pi* self->radius* self->radius;
 }
 
-int Complex_get_img(struct Complex* self) {
-	return self->img;
+typedef struct Square{
+	struct Shape super;
+	int side;
+} Square;
+
+Square* Square_init(struct Square* self, int side) {
+	if (self == NULL) {
+		self = (Square*) malloc(sizeof(Square));
+	}
+	
+	self->side = side;
+	return self;
 }
 
-void Complex_set_img(struct Complex* self, int img) {
-	self->img = img;
+int Square_get_side(struct Square* self) {
+	return self->side;
 }
 
-int Complex_squared_mod(struct Complex* self) {
-	return self->real* self->real+ self->img* self->img;
+int Square_area(struct Square* self) {
+	return self->side* self->side;
 }
 
-void Complex_add(struct Complex* self, Complex* c1, Complex* c2) {
-	self->real = c1->real+ c2->real;
-	self->img = c1->img+ c2->img;
+typedef struct SquareWithCirclesOnCorners{
+	struct Square super_Square;
+	struct Circle super_Circle;
+} SquareWithCirclesOnCorners;
+
+SquareWithCirclesOnCorners* SquareWithCirclesOnCorners_init(struct SquareWithCirclesOnCorners* self, int side, int radius) {
+	if (self == NULL) {
+		self = (SquareWithCirclesOnCorners*) malloc(sizeof(SquareWithCirclesOnCorners));
+	}
+	
+	self->super_Square.side = side;
+	self->super_Circle.radius = radius;
+	return self;
 }
 
-void Complex_print_complex(struct Complex* self) {
-	printf("%d, %d\n", self->real, self->img);
+int SquareWithCirclesOnCorners_area(struct SquareWithCirclesOnCorners* self) {
+	int int_pi;
+	int_pi = 3;
+	return Square_get_side(&self->super_Square)* Square_get_side(&self->super_Square)+ 3* int_pi* Circle_get_radius(&self->super_Circle)* Circle_get_radius(&self->super_Circle);
+}
+
+typedef struct SquareWithCirclesOnCorners2{
+	struct Square* s;
+	struct Circle* c;
+} SquareWithCirclesOnCorners2;
+
+SquareWithCirclesOnCorners2* SquareWithCirclesOnCorners2_init(struct SquareWithCirclesOnCorners2* self, int side, int radius) {
+	if (self == NULL) {
+		self = (SquareWithCirclesOnCorners2*) malloc(sizeof(SquareWithCirclesOnCorners2));
+	}
+	
+	self->s = Square_init(NULL, side);
+	self->c = Circle_init(NULL, radius);
+	return self;
+}
+
+int SquareWithCirclesOnCorners2_area(struct SquareWithCirclesOnCorners2* self) {
+	int int_pi_part;
+	int_pi_part = 3;
+	return Square_get_side(self->s)* Square_get_side(self->s)+ 3* int_pi_part* Circle_get_radius(self->c)* Circle_get_radius(self->c);
 }
 
 int main(){
-	struct Complex *c1, *c2, *c3;
-	c1 = Complex_init_2(NULL, 1, 2);
-	c2 = Complex_init_2(NULL, 3, 4);
-	c3 = Complex_init(NULL);
-	Complex_print_complex(c1);
-	Complex_print_complex(c2);
-	Complex_add(c3, c1, c2);
-	Complex_print_complex(c3);
-	Complex_set_real(c3, Complex_squared_mod(c1));
-	Complex_set_img(c3, Complex_squared_mod(c2));
-	Complex_print_complex(c3);
+	struct Circle* c;
+	struct Square* s;
+	struct SquareWithCirclesOnCorners* s1;
+	struct SquareWithCirclesOnCorners2* s2;
+	c = Circle_init(NULL, 4);
+	printf("%d\n", Circle_area(c));
+	s = Square_init(NULL, 4);
+	printf("%d\n", Square_area(s));
+	s1 = SquareWithCirclesOnCorners_init(NULL, 3, 5);
+	s2 = SquareWithCirclesOnCorners2_init(NULL, 3, 5);
+	printf("%d\n", SquareWithCirclesOnCorners_area(s1));
+	printf("%d\n", SquareWithCirclesOnCorners2_area(s2));
 	
 	return 0;
 }

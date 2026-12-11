@@ -314,9 +314,6 @@ class oosMyListener(oosListener):
         method_name = ctx.ID().getText()
         self.raw_method_name = method_name
         
-        #self.symbol_table["classes"][self.current_class]["methods"][method_name] = self.current_class
-        #self.symbol_table["classes"][self.current_class]["method_paths"][method_name] = ""
-        
         #add method counter 0
         if method_name not in self.method_counts:
             self.method_counts[method_name] = 1
@@ -500,6 +497,7 @@ class oosMyListener(oosListener):
 
         if ctx.ID():
             obj_name = ctx.ID().getText()
+
             #self.obj().function()
             if ctx.getChild(0).getText() == "self.":
                 field_path = self.symbol_table["classes"][self.current_class]["field_paths"].get(obj_name, obj_name)
@@ -516,9 +514,7 @@ class oosMyListener(oosListener):
             obj_c = "self"
             obj_class = self.current_class
 
-        #owner_class = self.symbol_table["classes"][obj_class]["methods"].get(func_name, obj_class)
-        #method_path = self.symbol_table["classes"][obj_class]["method_paths"].get(func_name, "")
-
+       
         key = (func_name, len(arg_code))
         c_func = self.symbol_table["classes"][obj_class]["methods"].get(key, f"{obj_class}_{func_name}")
         method_path = self.symbol_table["classes"][obj_class]["method_paths"].get(key, "")
@@ -528,33 +524,11 @@ class oosMyListener(oosListener):
         all_args = ", ".join([obj_c] + arg_code)
         self.add_output(f"{c_func}({all_args});")
 
-        # self.add_output(f"{owner_class}_{func_name}({all_args});")
-        
-        #if owner_class != obj_class:
-        #    obj_c = f"(struct {owner_class}*){obj_c}"
-
-        #all_args = ", ".join([obj_c] + arg_code)
-        #self.add_output(f"{obj_class}_{func_name}({all_args})")
-
 
     #If Statement
     def enterIf_stat(self, ctx: oosParser.If_statContext):
         self.write_states("Entering If Statement")
         self.if_cond.append(ctx.condition())
-
-        #cond = ctx.condition().getText().replace("self.", "self->")
-        #self.add_output(f"if ({cond}) {{")
-        '''
-        cond = ctx.condition().getText()
-        if self.current_class in self.symbol_table["classes"]:
-            field_paths = self.symbol_table["classes"][self.current_class]["field_paths"]
-            for field_name in field_paths:
-                cond = cond.replace("self." + field_name, "self->" + field_paths[field_name])
-
-        cond = cond.replace("self.", "self->")
-        self.add_output(f"if ({cond}) {{")
-        self.add_tab()
-        '''
         
     def exitIf_stat(self, ctx: oosParser.If_statContext):
         self.write_states("Exiting If Statement")
@@ -579,20 +553,6 @@ class oosMyListener(oosListener):
     def enterWhile_stat(self, ctx: oosParser.While_statContext):
         self.write_states("Entering While Statement")
         self.while_cond.append(ctx.condition())
-
-        #cond = ctx.condition().getText().replace("self.", "self->")
-        
-        ''''
-        cond = ctx.condition().getText()
-        if self.current_class in self.symbol_table["classes"]:
-            field_paths = self.symbol_table["classes"][self.current_class]["field_paths"]
-            for field_name in field_paths:
-                cond = cond.replace("self." + field_name, "self->" + field_paths[field_name])
-
-        cond = cond.replace("self.", "self->")
-        self.add_output(f"while ({cond}) {{")
-        self.add_tab()
-        '''
 
     def exitWhile_stat(self , ctx: oosParser.While_statContext):
         self.write_states("Exiting While Statement")
@@ -788,8 +748,6 @@ class oosMyListener(oosListener):
                     obj_c = obj_name
                     obj_class = self.symbol_table["local"][obj_name]
 
-                #owner_class = self.symbol_table["classes"][obj_class]["methods"].get(func_name, obj_class)
-                #method_path = self.symbol_table["classes"][obj_class]["method_paths"].get(func_name, "")
                 key = (func_name, len(arg_code))
                 c_func = self.symbol_table["classes"][obj_class]["methods"].get(key, f"{obj_class}_{func_name}")
                 method_path = self.symbol_table["classes"][obj_class]["method_paths"].get(key, "")
@@ -798,7 +756,6 @@ class oosMyListener(oosListener):
 
                 all_args = ", ".join([obj_c] + arg_code)
                 self.c_code[ctx] = f"{c_func}({all_args})"
-                #self.c_code[ctx] = f"{owner_class}_{func_name}({all_args})"
 
 
             # Constructor call
@@ -809,12 +766,7 @@ class oosMyListener(oosListener):
 
             # self method 
             else:
-                #owner_class = self.symbol_table["classes"][self.current_class]["methods"].get(func_name, self.current_class)
-                #method_path = self.symbol_table["classes"][self.current_class]["method_paths"].get(func_name, "")
-                #if owner_class != self.current_class:
-                #    first_arg = f"(struct {owner_class}*)self"
                 key = (func_name, len(arg_code))
-
 
                 c_func = self.symbol_table["classes"][self.current_class]["methods"].get(key, f"{self.current_class}_{func_name}")
                 method_path = self.symbol_table["classes"][self.current_class]["method_paths"].get(key, "")
@@ -825,14 +777,12 @@ class oosMyListener(oosListener):
 
                 all_args = ", ".join([first_arg] + arg_code)
                 self.c_code[ctx] = f"{c_func}({all_args})"
-                #self.c_code[ctx] = f"{owner_class}_{func_name}({all_args})"
             
 
         # ID '.' ID
         elif len(ctx.ID()) == 2:
             obj_name = ctx.ID(0).getText()
             field_name = ctx.ID(1).getText()
-            #self.c_code[ctx] = f"{obj_name}->{field_name}"
             obj_class = self.symbol_table["local"].get(obj_name)
 
             if obj_class in self.symbol_table["classes"]:
@@ -886,11 +836,6 @@ class oosMyListener(oosListener):
             exp1 = self.c_code[ctx.expression(0)]
             exp2 = self.c_code[ctx.expression(1)]
             op = ctx.rel_oper().getText()
-            #if op == "==":
-            #    op = "=="
-            #elif op == "<>":
-            #    op = "!="
-            
             self.c_code[ctx] = f"{exp1} {op} {exp2}"
 
     #Func_call

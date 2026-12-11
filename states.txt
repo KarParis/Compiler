@@ -1,6 +1,450 @@
 Entering of Start Rule
 Entering Classes
-Entering Class Definition : Complex
+Entering Class Definition : Shape
+Entering Class Name
+Exiting Class Name
+Entering Declarations
+Entering Decl_line
+Entering Types
+Exiting Types
+Exiting Decl_line
+Entering Decl_line
+Entering Types
+Exiting Types
+Exiting Decl_line
+Exiting Declarations
+Entering Class Body
+Entering Constructor Definition
+Entering Parameters
+Entering Parlist
+Entering Types
+Exiting Types
+Entering Types
+Exiting Types
+Exiting Parlist
+Exiting Parameters
+Entering Class Name
+Exiting Class Name
+Entering Declarations
+Exiting Declarations
+Entering Method Body
+Entering Declarations
+Exiting Declarations
+Entering Statements
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Exiting Statements
+Exiting Method Body
+Exiting Constructor Definition
+Entering Constructor Definition
+Entering Parameters
+Entering Parlist
+Entering Types
+Exiting Types
+Entering Types
+Exiting Types
+Entering Types
+Exiting Types
+Exiting Parlist
+Exiting Parameters
+Entering Class Name
+Exiting Class Name
+Entering Declarations
+Exiting Declarations
+Entering Method Body
+Entering Declarations
+Exiting Declarations
+Entering Statements
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Exiting Statements
+Exiting Method Body
+Exiting Constructor Definition
+Entering Method Definition
+Entering Parameters
+Entering Parlist
+Entering Types
+Exiting Types
+Entering Types
+Exiting Types
+Exiting Parlist
+Exiting Parameters
+Entering Declarations
+Exiting Declarations
+Entering Method Body
+Entering Declarations
+Exiting Declarations
+Entering Statements
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Entering Add Operator
+Exiting Add Operator
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Entering Add Operator
+Exiting Add Operator
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Exiting Statements
+Exiting Method Body
+Exiting Method Definition
+Entering Method Definition
+Entering Parameters
+Entering Parlist
+Entering Types
+Exiting Types
+Exiting Parlist
+Exiting Parameters
+Entering Declarations
+Exiting Declarations
+Entering Method Body
+Entering Declarations
+Exiting Declarations
+Entering Statements
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Entering Add Operator
+Exiting Add Operator
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Exiting Statements
+Exiting Method Body
+Exiting Method Definition
+Entering Method Definition
+Entering Parameters
+Entering Parlist
+Entering Types
+Exiting Types
+Exiting Parlist
+Exiting Parameters
+Entering Declarations
+Exiting Declarations
+Entering Method Body
+Entering Declarations
+Exiting Declarations
+Entering Statements
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Exiting Statements
+Exiting Method Body
+Exiting Method Definition
+Entering Method Definition
+Entering Parameters
+Entering Parlist
+Exiting Parlist
+Exiting Parameters
+Entering Declarations
+Exiting Declarations
+Entering Method Body
+Entering Declarations
+Exiting Declarations
+Entering Statements
+Entering Statement
+Entering Return Statement
+Exiting Return Statement
+Exiting Statement
+Exiting Statements
+Exiting Method Body
+Exiting Method Definition
+Exiting Class Body
+Exiting Class Definition : Shape
+
+Entering Class Definition : Circle
+Entering Class Name
+Exiting Class Name
+Entering Class Name
+Exiting Class Name
+Entering Declarations
+Entering Decl_line
+Entering Types
+Exiting Types
+Exiting Decl_line
+Entering Decl_line
+Entering Types
+Exiting Types
+Exiting Decl_line
+Exiting Declarations
+Entering Class Body
+Entering Constructor Definition
+Entering Parameters
+Entering Parlist
+Entering Types
+Exiting Types
+Exiting Parlist
+Exiting Parameters
+Entering Class Name
+Exiting Class Name
+Entering Declarations
+Exiting Declarations
+Entering Method Body
+Entering Declarations
+Exiting Declarations
+Entering Statements
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Exiting Statements
+Exiting Method Body
+Exiting Constructor Definition
+Entering Constructor Definition
+Entering Parameters
+Entering Parlist
+Entering Types
+Exiting Types
+Entering Types
+Exiting Types
+Entering Types
+Exiting Types
+Entering Types
+Exiting Types
+Exiting Parlist
+Exiting Parameters
+Entering Class Name
+Exiting Class Name
+Entering Declarations
+Exiting Declarations
+Entering Method Body
+Entering Declarations
+Exiting Declarations
+Entering Statements
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Exiting Statements
+Exiting Method Body
+Exiting Constructor Definition
+Entering Method Definition
+Entering Parameters
+Entering Parlist
+Exiting Parlist
+Exiting Parameters
+Entering Declarations
+Exiting Declarations
+Entering Method Body
+Entering Declarations
+Exiting Declarations
+Entering Statements
+Entering Statement
+Entering Return Statement
+Exiting Return Statement
+Exiting Statement
+Exiting Statements
+Exiting Method Body
+Exiting Method Definition
+Entering Method Definition
+Entering Parameters
+Entering Parlist
+Exiting Parlist
+Exiting Parameters
+Entering Declarations
+Entering Decl_line
+Entering Types
+Exiting Types
+Exiting Decl_line
+Exiting Declarations
+Entering Method Body
+Entering Declarations
+Exiting Declarations
+Entering Statements
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Entering Statement
+Entering Return Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Entering Mul Operator
+Exiting Mul Operator
+Entering Factor
+Exiting Factor
+Entering Mul Operator
+Exiting Mul Operator
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Return Statement
+Exiting Statement
+Exiting Statements
+Exiting Method Body
+Exiting Method Definition
+Exiting Class Body
+Exiting Class Definition : Circle
+
+Entering Class Definition : Square
+Entering Class Name
+Exiting Class Name
 Entering Class Name
 Exiting Class Name
 Entering Declarations
@@ -13,6 +457,8 @@ Entering Class Body
 Entering Constructor Definition
 Entering Parameters
 Entering Parlist
+Entering Types
+Exiting Types
 Exiting Parlist
 Exiting Parameters
 Entering Class Name
@@ -35,21 +481,70 @@ Exiting Term
 Exiting Expression
 Exiting Assignment Statement
 Exiting Statement
+Exiting Statements
+Exiting Method Body
+Exiting Constructor Definition
+Entering Method Definition
+Entering Parameters
+Entering Parlist
+Exiting Parlist
+Exiting Parameters
+Entering Declarations
+Exiting Declarations
+Entering Method Body
+Entering Declarations
+Exiting Declarations
+Entering Statements
 Entering Statement
-Entering Assignment Statement
+Entering Return Statement
+Exiting Return Statement
+Exiting Statement
+Exiting Statements
+Exiting Method Body
+Exiting Method Definition
+Entering Method Definition
+Entering Parameters
+Entering Parlist
+Exiting Parlist
+Exiting Parameters
+Entering Declarations
+Exiting Declarations
+Entering Method Body
+Entering Declarations
+Exiting Declarations
+Entering Statements
+Entering Statement
+Entering Return Statement
 Entering Expression
 Entering Optional Sign
 Exiting Optional Sign
 Entering Term
 Entering Factor
 Exiting Factor
+Entering Mul Operator
+Exiting Mul Operator
+Entering Factor
+Exiting Factor
 Exiting Term
 Exiting Expression
-Exiting Assignment Statement
+Exiting Return Statement
 Exiting Statement
 Exiting Statements
 Exiting Method Body
-Exiting Constructor Definition
+Exiting Method Definition
+Exiting Class Body
+Exiting Class Definition : Square
+
+Entering Class Definition : SquareWithCirclesOnCorners
+Entering Class Name
+Exiting Class Name
+Entering Class Name
+Exiting Class Name
+Entering Class Name
+Exiting Class Name
+Entering Declarations
+Exiting Declarations
+Entering Class Body
 Entering Constructor Definition
 Entering Parameters
 Entering Parlist
@@ -99,31 +594,11 @@ Entering Parameters
 Entering Parlist
 Exiting Parlist
 Exiting Parameters
-Entering Class Name
-Exiting Class Name
 Entering Declarations
-Exiting Declarations
-Entering Method Body
-Entering Declarations
-Exiting Declarations
-Entering Statements
-Entering Statement
-Entering Return Statement
-Exiting Return Statement
-Exiting Statement
-Exiting Statements
-Exiting Method Body
-Exiting Method Definition
-Entering Method Definition
-Entering Parameters
-Entering Parlist
+Entering Decl_line
 Entering Types
 Exiting Types
-Entering Types
-Exiting Types
-Exiting Parlist
-Exiting Parameters
-Entering Declarations
+Exiting Decl_line
 Exiting Declarations
 Entering Method Body
 Entering Declarations
@@ -142,134 +617,28 @@ Exiting Expression
 Exiting Assignment Statement
 Exiting Statement
 Entering Statement
-Entering Assignment Statement
-Entering Expression
-Entering Optional Sign
-Exiting Optional Sign
-Entering Term
-Entering Factor
-Exiting Factor
-Exiting Term
-Exiting Expression
-Exiting Assignment Statement
-Exiting Statement
-Exiting Statements
-Exiting Method Body
-Exiting Method Definition
-Entering Method Definition
-Entering Parameters
-Entering Parlist
-Exiting Parlist
-Exiting Parameters
-Entering Declarations
-Exiting Declarations
-Entering Method Body
-Entering Declarations
-Exiting Declarations
-Entering Statements
-Entering Statement
-Entering Return Statement
-Exiting Return Statement
-Exiting Statement
-Exiting Statements
-Exiting Method Body
-Exiting Method Definition
-Entering Method Definition
-Entering Parameters
-Entering Parlist
-Entering Types
-Exiting Types
-Exiting Parlist
-Exiting Parameters
-Entering Declarations
-Exiting Declarations
-Entering Method Body
-Entering Declarations
-Exiting Declarations
-Entering Statements
-Entering Statement
-Entering Assignment Statement
-Entering Expression
-Entering Optional Sign
-Exiting Optional Sign
-Entering Term
-Entering Factor
-Exiting Factor
-Exiting Term
-Exiting Expression
-Exiting Assignment Statement
-Exiting Statement
-Exiting Statements
-Exiting Method Body
-Exiting Method Definition
-Entering Method Definition
-Entering Parameters
-Entering Parlist
-Exiting Parlist
-Exiting Parameters
-Entering Declarations
-Exiting Declarations
-Entering Method Body
-Entering Declarations
-Exiting Declarations
-Entering Statements
-Entering Statement
-Entering Return Statement
-Exiting Return Statement
-Exiting Statement
-Exiting Statements
-Exiting Method Body
-Exiting Method Definition
-Entering Method Definition
-Entering Parameters
-Entering Parlist
-Entering Types
-Exiting Types
-Exiting Parlist
-Exiting Parameters
-Entering Declarations
-Exiting Declarations
-Entering Method Body
-Entering Declarations
-Exiting Declarations
-Entering Statements
-Entering Statement
-Entering Assignment Statement
-Entering Expression
-Entering Optional Sign
-Exiting Optional Sign
-Entering Term
-Entering Factor
-Exiting Factor
-Exiting Term
-Exiting Expression
-Exiting Assignment Statement
-Exiting Statement
-Exiting Statements
-Exiting Method Body
-Exiting Method Definition
-Entering Method Definition
-Entering Parameters
-Entering Parlist
-Exiting Parlist
-Exiting Parameters
-Entering Declarations
-Exiting Declarations
-Entering Method Body
-Entering Declarations
-Exiting Declarations
-Entering Statements
-Entering Statement
 Entering Return Statement
 Entering Expression
 Entering Optional Sign
 Exiting Optional Sign
 Entering Term
 Entering Factor
+Entering Func Call
+Entering Arguments
+Entering Arglist
+Exiting Arglist
+Exiting Arguments
+Exiting Func Call
 Exiting Factor
 Entering Mul Operator
 Exiting Mul Operator
 Entering Factor
+Entering Func Call
+Entering Arguments
+Entering Arglist
+Exiting Arglist
+Exiting Arguments
+Exiting Func Call
 Exiting Factor
 Exiting Term
 Entering Add Operator
@@ -281,110 +650,241 @@ Entering Mul Operator
 Exiting Mul Operator
 Entering Factor
 Exiting Factor
+Entering Mul Operator
+Exiting Mul Operator
+Entering Factor
+Entering Func Call
+Entering Arguments
+Entering Arglist
+Exiting Arglist
+Exiting Arguments
+Exiting Func Call
+Exiting Factor
+Entering Mul Operator
+Exiting Mul Operator
+Entering Factor
+Entering Func Call
+Entering Arguments
+Entering Arglist
+Exiting Arglist
+Exiting Arguments
+Exiting Func Call
+Exiting Factor
 Exiting Term
 Exiting Expression
 Exiting Return Statement
-Exiting Statement
-Exiting Statements
-Exiting Method Body
-Exiting Method Definition
-Entering Method Definition
-Entering Parameters
-Entering Parlist
-Entering Types
-Entering Class Name
-Exiting Class Name
-Exiting Types
-Entering Types
-Entering Class Name
-Exiting Class Name
-Exiting Types
-Exiting Parlist
-Exiting Parameters
-Entering Declarations
-Exiting Declarations
-Entering Method Body
-Entering Declarations
-Exiting Declarations
-Entering Statements
-Entering Statement
-Entering Assignment Statement
-Entering Expression
-Entering Optional Sign
-Exiting Optional Sign
-Entering Term
-Entering Factor
-Exiting Factor
-Exiting Term
-Entering Add Operator
-Exiting Add Operator
-Entering Term
-Entering Factor
-Exiting Factor
-Exiting Term
-Exiting Expression
-Exiting Assignment Statement
-Exiting Statement
-Entering Statement
-Entering Assignment Statement
-Entering Expression
-Entering Optional Sign
-Exiting Optional Sign
-Entering Term
-Entering Factor
-Exiting Factor
-Exiting Term
-Entering Add Operator
-Exiting Add Operator
-Entering Term
-Entering Factor
-Exiting Factor
-Exiting Term
-Exiting Expression
-Exiting Assignment Statement
-Exiting Statement
-Exiting Statements
-Exiting Method Body
-Exiting Method Definition
-Entering Method Definition
-Entering Parameters
-Entering Parlist
-Exiting Parlist
-Exiting Parameters
-Entering Declarations
-Exiting Declarations
-Entering Method Body
-Entering Declarations
-Exiting Declarations
-Entering Statements
-Entering Statement
-Entering Print Statement
-Entering Expression
-Entering Optional Sign
-Exiting Optional Sign
-Entering Term
-Entering Factor
-Exiting Factor
-Exiting Term
-Exiting Expression
-Entering Expression
-Entering Optional Sign
-Exiting Optional Sign
-Entering Term
-Entering Factor
-Exiting Factor
-Exiting Term
-Exiting Expression
-Exiting Print Statement
 Exiting Statement
 Exiting Statements
 Exiting Method Body
 Exiting Method Definition
 Exiting Class Body
-Exiting Class Definition : Complex
+Exiting Class Definition : SquareWithCirclesOnCorners
+
+Entering Class Definition : SquareWithCirclesOnCorners2
+Entering Class Name
+Exiting Class Name
+Entering Declarations
+Entering Decl_line
+Entering Types
+Entering Class Name
+Exiting Class Name
+Exiting Types
+Exiting Decl_line
+Entering Decl_line
+Entering Types
+Entering Class Name
+Exiting Class Name
+Exiting Types
+Exiting Decl_line
+Exiting Declarations
+Entering Class Body
+Entering Constructor Definition
+Entering Parameters
+Entering Parlist
+Entering Types
+Exiting Types
+Entering Types
+Exiting Types
+Exiting Parlist
+Exiting Parameters
+Entering Class Name
+Exiting Class Name
+Entering Declarations
+Exiting Declarations
+Entering Method Body
+Entering Declarations
+Exiting Declarations
+Entering Statements
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Entering Func Call
+Entering Arguments
+Entering Arglist
+Entering Argitem
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Argitem
+Exiting Arglist
+Exiting Arguments
+Exiting Func Call
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Entering Func Call
+Entering Arguments
+Entering Arglist
+Entering Argitem
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Argitem
+Exiting Arglist
+Exiting Arguments
+Exiting Func Call
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Exiting Statements
+Exiting Method Body
+Exiting Constructor Definition
+Entering Method Definition
+Entering Parameters
+Entering Parlist
+Exiting Parlist
+Exiting Parameters
+Entering Declarations
+Entering Decl_line
+Entering Types
+Exiting Types
+Exiting Decl_line
+Exiting Declarations
+Entering Method Body
+Entering Declarations
+Exiting Declarations
+Entering Statements
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Entering Statement
+Entering Return Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Entering Func Call
+Entering Arguments
+Entering Arglist
+Exiting Arglist
+Exiting Arguments
+Exiting Func Call
+Exiting Factor
+Entering Mul Operator
+Exiting Mul Operator
+Entering Factor
+Entering Func Call
+Entering Arguments
+Entering Arglist
+Exiting Arglist
+Exiting Arguments
+Exiting Func Call
+Exiting Factor
+Exiting Term
+Entering Add Operator
+Exiting Add Operator
+Entering Term
+Entering Factor
+Exiting Factor
+Entering Mul Operator
+Exiting Mul Operator
+Entering Factor
+Exiting Factor
+Entering Mul Operator
+Exiting Mul Operator
+Entering Factor
+Entering Func Call
+Entering Arguments
+Entering Arglist
+Exiting Arglist
+Exiting Arguments
+Exiting Func Call
+Exiting Factor
+Entering Mul Operator
+Exiting Mul Operator
+Entering Factor
+Entering Func Call
+Entering Arguments
+Entering Arglist
+Exiting Arglist
+Exiting Arguments
+Exiting Func Call
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Return Statement
+Exiting Statement
+Exiting Statements
+Exiting Method Body
+Exiting Method Definition
+Exiting Class Body
+Exiting Class Definition : SquareWithCirclesOnCorners2
 
 Entering Main Class Definition : main
 Entering Declarations
+Entering Decl_line
+Entering Types
+Entering Class Name
+Exiting Class Name
+Exiting Types
+Exiting Decl_line
+Entering Decl_line
+Entering Types
+Entering Class Name
+Exiting Class Name
+Exiting Types
+Exiting Decl_line
+Entering Decl_line
+Entering Types
+Entering Class Name
+Exiting Class Name
+Exiting Types
+Exiting Decl_line
 Entering Decl_line
 Entering Types
 Entering Class Name
@@ -420,6 +920,42 @@ Exiting Factor
 Exiting Term
 Exiting Expression
 Exiting Argitem
+Exiting Arglist
+Exiting Arguments
+Exiting Func Call
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Assignment Statement
+Exiting Statement
+Entering Statement
+Entering Print Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Entering Func Call
+Entering Arguments
+Entering Arglist
+Exiting Arglist
+Exiting Arguments
+Exiting Func Call
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Print Statement
+Exiting Statement
+Entering Statement
+Entering Assignment Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Entering Func Call
+Entering Arguments
+Entering Arglist
 Entering Argitem
 Entering Expression
 Entering Optional Sign
@@ -437,6 +973,24 @@ Exiting Factor
 Exiting Term
 Exiting Expression
 Exiting Assignment Statement
+Exiting Statement
+Entering Statement
+Entering Print Statement
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Entering Func Call
+Entering Arguments
+Entering Arglist
+Exiting Arglist
+Exiting Arguments
+Exiting Func Call
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Print Statement
 Exiting Statement
 Entering Statement
 Entering Assignment Statement
@@ -486,6 +1040,26 @@ Entering Factor
 Entering Func Call
 Entering Arguments
 Entering Arglist
+Entering Argitem
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Argitem
+Entering Argitem
+Entering Expression
+Entering Optional Sign
+Exiting Optional Sign
+Entering Term
+Entering Factor
+Exiting Factor
+Exiting Term
+Exiting Expression
+Exiting Argitem
 Exiting Arglist
 Exiting Arguments
 Exiting Func Call
@@ -495,71 +1069,7 @@ Exiting Expression
 Exiting Assignment Statement
 Exiting Statement
 Entering Statement
-Entering Direct Call Statement
-Entering Func Call
-Entering Arguments
-Entering Arglist
-Exiting Arglist
-Exiting Arguments
-Exiting Func Call
-Exiting Direct Call Statement
-Exiting Statement
-Entering Statement
-Entering Direct Call Statement
-Entering Func Call
-Entering Arguments
-Entering Arglist
-Exiting Arglist
-Exiting Arguments
-Exiting Func Call
-Exiting Direct Call Statement
-Exiting Statement
-Entering Statement
-Entering Direct Call Statement
-Entering Func Call
-Entering Arguments
-Entering Arglist
-Entering Argitem
-Entering Expression
-Entering Optional Sign
-Exiting Optional Sign
-Entering Term
-Entering Factor
-Exiting Factor
-Exiting Term
-Exiting Expression
-Exiting Argitem
-Entering Argitem
-Entering Expression
-Entering Optional Sign
-Exiting Optional Sign
-Entering Term
-Entering Factor
-Exiting Factor
-Exiting Term
-Exiting Expression
-Exiting Argitem
-Exiting Arglist
-Exiting Arguments
-Exiting Func Call
-Exiting Direct Call Statement
-Exiting Statement
-Entering Statement
-Entering Direct Call Statement
-Entering Func Call
-Entering Arguments
-Entering Arglist
-Exiting Arglist
-Exiting Arguments
-Exiting Func Call
-Exiting Direct Call Statement
-Exiting Statement
-Entering Statement
-Entering Direct Call Statement
-Entering Func Call
-Entering Arguments
-Entering Arglist
-Entering Argitem
+Entering Print Statement
 Entering Expression
 Entering Optional Sign
 Exiting Optional Sign
@@ -574,18 +1084,10 @@ Exiting Func Call
 Exiting Factor
 Exiting Term
 Exiting Expression
-Exiting Argitem
-Exiting Arglist
-Exiting Arguments
-Exiting Func Call
-Exiting Direct Call Statement
+Exiting Print Statement
 Exiting Statement
 Entering Statement
-Entering Direct Call Statement
-Entering Func Call
-Entering Arguments
-Entering Arglist
-Entering Argitem
+Entering Print Statement
 Entering Expression
 Entering Optional Sign
 Exiting Optional Sign
@@ -600,21 +1102,7 @@ Exiting Func Call
 Exiting Factor
 Exiting Term
 Exiting Expression
-Exiting Argitem
-Exiting Arglist
-Exiting Arguments
-Exiting Func Call
-Exiting Direct Call Statement
-Exiting Statement
-Entering Statement
-Entering Direct Call Statement
-Entering Func Call
-Entering Arguments
-Entering Arglist
-Exiting Arglist
-Exiting Arguments
-Exiting Func Call
-Exiting Direct Call Statement
+Exiting Print Statement
 Exiting Statement
 Exiting Statements
 Exiting Method Body
