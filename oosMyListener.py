@@ -36,6 +36,9 @@ class oosMyListener(oosListener):
 
         self.states_logs = []
 
+        #current method or constructor in for symbol table
+        self.current_info = None
+
     def add_tab(self):
         self.tabs += 1
 
@@ -54,6 +57,58 @@ class oosMyListener(oosListener):
         self.states_logs.append(text)
 
 
+#--------------- SYMBOL TABLE ---------------    
+    
+    def write_symbol_table(self):
+        with open("symbolTable.txt", "w", encoding = "utf-8") as f:
+
+            for class_name, info in self.symbol_table["classes"].items():
+                f.write(f"\nClass: {class_name}\n")
+                f.write("\tfields:\n")
+
+                for name, var_type in info["fields"].items():
+                    
+                    #skip inhereted fields
+                    if "." in info["field_paths"].get(name, name):
+                        continue
+                    elif var_type != "int":
+                        var_type = f"struct {var_type}*"
+
+                    f.write(f"\t\t{name}: {var_type}\n")
+
+                if class_name == "main":
+                    sections = [("methods", "method_info")]
+                else:
+                    f.write("\tparents:\n")
+                    for parent in info["parents"]:
+                        if len(info["parents"]) == 1:
+                            super_name = "super"
+                        else:
+                            super_name = f"super_{parent}"
+                        f.write(f"\t\t{parent}: {super_name}\n")
+                    sections = [("constructors", "constructor_info"), ("methods", "method_info")]
+
+
+                for title, key in sections:
+                    f.write(f"\t{title}:\n")
+                    for func_name, func_info in info[key].items():
+                        f.write(f"\t\t{func_name}:\n")
+
+                        for item, value in func_info.items():
+                            if item == "local_variables":
+                                f.write("\t\t\tlocal_variables:\n")
+                                for name, var_type in value.items():
+                                    f.write(f"\t\t\t\t{name}: {var_type}\n")
+
+                            else:
+                                f.write(f"\t\t\t{item}: {value}\n")
+
+
+                if class_name != "main":
+                    f.write("\treturn_types:\n")
+                
+                                    
+
 #--------------- MY LISTENER ---------------
 
     #Start Rule
@@ -70,7 +125,7 @@ class oosMyListener(oosListener):
             f.write(self.get_output())
         with open("states.txt", "w") as f:
             f.write("\n".join(self.states_logs))
-
+        self.write_symbol_table()
 
 
     #Classes    
@@ -87,14 +142,15 @@ class oosMyListener(oosListener):
         class_name = ctx.class_name(0).getText()
         self.current_class = class_name
         self.write_states(f"Entering Class Definition : {self.current_class}")
-
         self.symbol_table["classes"][class_name] = {
             "parents": [],
             "fields": {},
             "field_paths": {},
             "constructors": {},
             "methods": {},
-            "method_paths": {}
+            "method_paths": {}, 
+            "method_info": {}, 
+            "constructor_info": {}
         }
         
         self.add_output("typedef struct " + self.current_class + "{")
@@ -154,6 +210,17 @@ class oosMyListener(oosListener):
     #Class main def
     def enterClass_main_def(self, ctx: oosParser.Class_main_defContext):
         self.current_class = "main"
+        self.symbol_table["classes"]["main"] = {
+            "parents": {},
+            "fields": {},
+            "field_paths": {},
+            "constructors": {},
+            "methods": {},
+            "method_paths": {},
+            "method_info": {},
+            "constructor_info": {}
+        }
+
         self.write_states(f"Entering Main Class Definition : {self.current_class}")
         self.add_output("int main(){")
         self.add_tab()
@@ -227,7 +294,16 @@ class oosMyListener(oosListener):
             #local variable
             if self.in_method or self.current_class == "main":
                 self.symbol_table["local"][var_name] = raw_var_type
+
+                #add fields for main class to symbol table file 
+                if self.current_class == "main" and self.current_method != "main":
+                    self.symbol_table["classes"][self.current_class]["fields"][var_name] = raw_var_type
+                #add fields for main method to symbol table file 
+                else:
+                    self.current_info["local_variables"][var_name] = var_type
+
                 ids.append(var_name)
+
             #class field
             else:
                 if var_name not in self.symbol_table["classes"][self.current_class]["fields"]:
@@ -287,6 +363,15 @@ class oosMyListener(oosListener):
                 
             self.current_method = constructor_name
 
+            #constructor info for symbol table file
+            self.current_info = {
+                "return_type": self.current_class,
+                "param_count": len(ctx.parameters().parlist().ID()),
+                "local_variables": {},
+                "is_constructor": True
+            }
+            self.symbol_table["classes"][self.current_class]["constructor_info"][self.current_method] = self.current_info
+
         else:
            print("Class does not have a construtor")
            exit(0) 
@@ -336,6 +421,17 @@ class oosMyListener(oosListener):
             else:
                 self.return_type = "void"
 
+
+        #method info for symbol table file
+        self.current_info = {
+            "return_type": self.return_type,
+            "param_count": len(ctx.parameters().parlist().ID()),
+            "local_variables": {},
+            "original_name": method_name,
+            "c_name": self.current_method
+        }
+        self.symbol_table["classes"][self.current_class]["method_info"][self.current_method] = self.current_info
+
     def exitMethod_def(self, ctx: oosParser.Method_defContext):
         self.write_states("Exiting Method Definition")
         self.remove_tab()
@@ -352,6 +448,15 @@ class oosMyListener(oosListener):
         self.write_states("Entering Method Main Definition")
         self.in_method = True
         self.current_method = "main"
+
+        self.current_info = {
+            "return_type": "void",
+            "param_count": 0,
+            "local_variables": {},
+            "original_name": "main",
+            "c_name": "main"
+        }
+        self.symbol_table["classes"]["main"]["method_info"]["main"] = self.current_info
 
         #clear local variables
        # self.symbol_table["local"].clear()

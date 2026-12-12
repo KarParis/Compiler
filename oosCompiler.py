@@ -23,6 +23,7 @@ def main():
 
     print("Created output.c")
     print("Created states.txt")
+    print("Created symbolTable.txt")
     
 
 if __name__ == "__main__":

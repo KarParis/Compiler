@@ -1,0 +1,158 @@
+
+Class: Shape
+	fields:
+		x: int
+		y: int
+		color: int
+	parents:
+	constructors:
+		Shape_init:
+			return_type: Shape
+			param_count: 2
+			local_variables:
+			is_constructor: True
+		Shape_init_2:
+			return_type: Shape
+			param_count: 3
+			local_variables:
+			is_constructor: True
+	methods:
+		Shape_move:
+			return_type: void
+			param_count: 2
+			local_variables:
+			original_name: move
+			c_name: Shape_move
+		Shape_move_2:
+			return_type: void
+			param_count: 1
+			local_variables:
+			original_name: move
+			c_name: Shape_move_2
+		Shape_set_x:
+			return_type: void
+			param_count: 1
+			local_variables:
+			original_name: set_x
+			c_name: Shape_set_x
+		Shape_get_x:
+			return_type: int
+			param_count: 0
+			local_variables:
+			original_name: get_x
+			c_name: Shape_get_x
+	return_types:
+
+Class: Circle
+	fields:
+		radius: int
+	parents:
+		Shape: super
+	constructors:
+		Circle_init:
+			return_type: Circle
+			param_count: 1
+			local_variables:
+			is_constructor: True
+		Circle_init_2:
+			return_type: Circle
+			param_count: 4
+			local_variables:
+			is_constructor: True
+	methods:
+		Circle_get_radius:
+			return_type: int
+			param_count: 0
+			local_variables:
+			original_name: get_radius
+			c_name: Circle_get_radius
+		Circle_area:
+			return_type: int
+			param_count: 0
+			local_variables:
+				int_pi: int
+			original_name: area
+			c_name: Circle_area
+	return_types:
+
+Class: Square
+	fields:
+		side: int
+	parents:
+		Shape: super
+	constructors:
+		Square_init:
+			return_type: Square
+			param_count: 1
+			local_variables:
+			is_constructor: True
+	methods:
+		Square_get_side:
+			return_type: int
+			param_count: 0
+			local_variables:
+			original_name: get_side
+			c_name: Square_get_side
+		Square_area:
+			return_type: int
+			param_count: 0
+			local_variables:
+			original_name: area
+			c_name: Square_area
+	return_types:
+
+Class: SquareWithCirclesOnCorners
+	fields:
+	parents:
+		Square: super_Square
+		Circle: super_Circle
+	constructors:
+		SquareWithCirclesOnCorners_init:
+			return_type: SquareWithCirclesOnCorners
+			param_count: 2
+			local_variables:
+			is_constructor: True
+	methods:
+		SquareWithCirclesOnCorners_area:
+			return_type: int
+			param_count: 0
+			local_variables:
+				int_pi: int
+			original_name: area
+			c_name: SquareWithCirclesOnCorners_area
+	return_types:
+
+Class: SquareWithCirclesOnCorners2
+	fields:
+		s: struct Square*
+		c: struct Circle*
+	parents:
+	constructors:
+		SquareWithCirclesOnCorners2_init:
+			return_type: SquareWithCirclesOnCorners2
+			param_count: 2
+			local_variables:
+			is_constructor: True
+	methods:
+		SquareWithCirclesOnCorners2_area:
+			return_type: int
+			param_count: 0
+			local_variables:
+				int_pi_part: int
+			original_name: area
+			c_name: SquareWithCirclesOnCorners2_area
+	return_types:
+
+Class: main
+	fields:
+		c: struct Circle*
+		s: struct Square*
+		s1: struct SquareWithCirclesOnCorners*
+		s2: struct SquareWithCirclesOnCorners2*
+	methods:
+		main:
+			return_type: void
+			param_count: 0
+			local_variables:
+			original_name: main
+			c_name: main

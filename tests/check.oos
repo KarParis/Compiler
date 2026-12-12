@@ -80,6 +80,13 @@ class Main:
     ;
 
     def main(self): -
+        int a, b;
+        Check d;
+        ;
+        a = 6; 
+        b = 7;
+        d = Check();
+        d.and_test(a, b);
         print 1111;
         c = Check();
         c.input_test();
